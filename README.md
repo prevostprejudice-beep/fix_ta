@@ -1,1 +1,1 @@
-# fix_ta
+# analisis_propagadaRadikal
